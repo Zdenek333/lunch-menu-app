@@ -14,3 +14,6 @@
 
 ## How to run
 
+- 1.Command: python -m venv venv
+- 2.Command: pip install "fastapi[standard]"
+- 3.Command: python -m uvicorn main:app --reload
